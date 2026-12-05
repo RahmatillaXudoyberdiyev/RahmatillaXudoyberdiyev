@@ -3,8 +3,6 @@
 # Hi there, I'm Rahmatilla Xudoyberdiyev 👋
 ### AI Systems & Agentic Workflows Engineer
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=RahmatillaXudoyberdiyev&theme=dark)](https://git.io/streak-stats)
-
 📍 **Tashkent, Uzbekistan** | 💼 **Available for new projects**  
 🌐 [rahmatilla.uz](https://www.rahmatilla.uz) • 💬 [Telegram](https://t.me/rahmatilla_uz) • 💼 [LinkedIn](https://www.linkedin.com/in/rahmatilla-xudoyberdiyev) • ✉️ [Email](mailto:xudoyberdiyevrahmatilla@gmail.com) • 📄 [Resume / CV](https://www.rahmatilla.uz/api/media/view?pathname=Rahmatilla_Xudoyberdiyev_-_Resume_5-1795089479785-w36tuxd-KIqEQwLvZOWxUkr0WrKlHkHKaHwYs7.pdf)
 

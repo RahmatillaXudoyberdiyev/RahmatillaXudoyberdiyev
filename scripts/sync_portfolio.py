@@ -130,8 +130,6 @@ def generate_header(profile):
         f"# Hi there, I'm {name} 👋",
         "### AI Systems & Agentic Workflows Engineer",
         "",
-        "[![GitHub Streak](https://streak-stats.demolab.com/?user=RahmatillaXudoyberdiyev&theme=dark)](https://git.io/streak-stats)",
-        "",
         f"📍 **{location}** | 💼 **{status}**  ",
         f"🌐 [rahmatilla.uz]({BASE_URL}) • 💬 [Telegram]({telegram}) • 💼 [LinkedIn]({linkedin}) • ✉️ [Email](mailto:{email}) • 📄 [Resume / CV]({resume_url})",
         "",
