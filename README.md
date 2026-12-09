@@ -4,7 +4,7 @@
 ### AI Systems & Agentic Workflows Engineer
 
 📍 **Tashkent, Uzbekistan** | 💼 **Available for new projects**  
-🌐 [rahmatilla.uz](https://www.rahmatilla.uz) • 💬 [Telegram](https://t.me/rahmatilla_uz) • 💼 [LinkedIn](https://www.linkedin.com/in/rahmatilla-xudoyberdiyev) • ✉️ [Email](mailto:xudoyberdiyevrahmatilla@gmail.com) • 📄 [Resume / CV](https://www.rahmatilla.uz/api/media/view?pathname=Rahmatilla_Xudoyberdiyev_-_Resume_5-1795089479785-w36tuxd-KIqEQwLvZOWxUkr0WrKlHkHKaHwYs7.pdf)
+🌐 [rahmatilla.uz](https://www.rahmatilla.uz) • 💬 [Telegram](https://t.me/rahmatilla_uz) • 💼 [LinkedIn](https://www.linkedin.com/in/rahmatilla-xudoyberdiyev) • ✉️ [Email](mailto:xudoyberdiyevrahmatilla@gmail.com) • 📄 [Resume / CV](https://www.rahmatilla.uz/api/media/view?pathname=Rahmatilla_Xudoyberdiyev_-_Resume_6-1796815180510-xan8nze-dFNQGmA6bRQg7MMbERqsehXVXFSN4q.pdf)
 
 </div>
 
@@ -63,23 +63,23 @@ _Contributors: Rahmatilla X., Hikmatilla X._
 
 ### 🛠️ Tech Stack & Skills
 
-**Agentic AI Workflow**  
-![Agentic AI Workflows](https://img.shields.io/badge/Agentic_AI-Multi--Agent_Orchestration-blueviolet?style=flat-square) ![Multi-Agent Orchestration](https://img.shields.io/badge/Orchestration-Multi--Agent-8A2BE2?style=flat-square) ![Reflection & Self-Correction](https://img.shields.io/badge/Reflection-Self--Correction-4B0082?style=flat-square) ![Tool Use & Function Calling](https://img.shields.io/badge/Tools-Function_Calling-6A0DAD?style=flat-square) ![Task Planning & Decomposition](https://img.shields.io/badge/Planning-Decomposition-7B1FA2?style=flat-square) ![Multi-LLM Routing (Gemini & Groq & Cloudflare)](https://img.shields.io/badge/LLM_Routing-Gemini_|_Groq_|_Cloudflare-orange?style=flat-square) ![Local-First Architecture](https://img.shields.io/badge/Architecture-Local--First-00897B?style=flat-square)
+**Agentic AI & RAG Systems**  
+![Multi-Agent Orchestration](https://img.shields.io/badge/Orchestration-Multi--Agent-8A2BE2?style=flat-square) ![Retrieval-Augmented Generation (RAG)](https://img.shields.io/badge/AI-RAG-blueviolet?style=flat-square) ![LangGraph](https://img.shields.io/badge/LangGraph-374151?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Model Context Protocol (MCP)](https://img.shields.io/badge/Model_Context_Protocol__MCP_-374151?style=flat-square) ![Tool Use & Function Calling](https://img.shields.io/badge/Tools-Function_Calling-6A0DAD?style=flat-square) ![Reflection & Self-Correction](https://img.shields.io/badge/Reflection-Self--Correction-4B0082?style=flat-square) ![Task Planning & Decomposition](https://img.shields.io/badge/Planning-Decomposition-7B1FA2?style=flat-square) ![Multi-LLM Routing](https://img.shields.io/badge/LLM_Routing-Gemini_|_Groq_|_Cloudflare-orange?style=flat-square) ![Local-First Architecture](https://img.shields.io/badge/Architecture-Local--First-00897B?style=flat-square)
 
-**Machine Learning & Deep Learning**  
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
+**Machine Learning & Computer Vision**  
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![Image Segmentation](https://img.shields.io/badge/Computer_Vision-Image_Segmentation-5C3EE8?style=flat-square) ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
 
-**Data Analysis & Web Scraping**  
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Dask](https://img.shields.io/badge/Dask-FD5A1E?style=flat-square&logo=dask&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-388E3C?style=flat-square) ![Scrapy](https://img.shields.io/badge/Scrapy-5A29E4?style=flat-square&logo=scrapy&logoColor=white)
+**Databases & Vector Search**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-374151?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square) ![HNSW](https://img.shields.io/badge/HNSW-4A148C?style=flat-square) ![Hybrid Search (BM25 & Cosine)](https://img.shields.io/badge/Hybrid_Search__BM25___Cosine_-374151?style=flat-square)
 
 <details>
 <summary><b>🧩 Additional Skills & Tooling (2 categories)</b></summary>
 
-**Databases & ORM**  
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square) ![HNSW](https://img.shields.io/badge/HNSW-4A148C?style=flat-square)
+**Full-Stack, Desktop & DevOps**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-374151?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square) ![HNSW](https://img.shields.io/badge/HNSW-4A148C?style=flat-square) ![Hybrid Search (BM25 & Cosine)](https://img.shields.io/badge/Hybrid_Search__BM25___Cosine_-374151?style=flat-square)
 
-**Software Development & Tools**  
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Aiogram](https://img.shields.io/badge/Aiogram-2CA5E0?style=flat-square&logo=telegram&logoColor=white) ![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+**Data Analysis & Web Scraping**  
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Dask](https://img.shields.io/badge/Dask-FD5A1E?style=flat-square&logo=dask&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-388E3C?style=flat-square) ![Scrapy](https://img.shields.io/badge/Scrapy-5A29E4?style=flat-square&logo=scrapy&logoColor=white)
 
 </details>
 
@@ -157,13 +157,6 @@ _Sherzod Jovliboyev Erkin o‘g‘li, Rahmatilla Khudoyberdiyev Khudoyberdi o‘
 ### 🌐 Languages
 
 **Uzbek**: `Native` • **English**: `C1 (IELTS 7.0)` • **Russian**: `A2`
-
-<details>
-<summary><b>More Languages (1)</b></summary>
-
-Korean: `A1 (TOPIK 1)`
-
-</details>
 
 ---
 
