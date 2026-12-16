@@ -102,13 +102,14 @@ _Jul 2025 - Dec 2025 · Part-time · On-site · Yangihayot, Tashkent, Uzbekistan
 
 ### 📜 Verified Credentials & Certifications
 
+* **[AI Analytics Week — Yandex School of Data Analysis (YSDA)](https://www.rahmatilla.uz/api/media/view?pathname=1177941a-7887-49f6-a1fa-c2590f5a6952_-_A-1797417081669-c4ru5qa-Hi8FSnO9cJdKzSIMc4bfO3BvouR5Xu.pdf)** — Yandex (Issued Dec 2026)
 * **[IBM RAG and Agentic AI Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/5DYCDXWRVIRM)** — IBM (Dec 2026)
 * **[Agentic AI](https://coursera.org/verify/0NOCIWLGSQNE)** — DeepLearning.AI (Oct 2026)
-* **[Sun'iy intellekt – NLP (nutq bilan ishlash)](https://mohirdev.uz/certificate/prac-e2261a41)** — Mohirdev (Oct 2023)
 
 <details>
-<summary><b>📜 More Certifications (1)</b></summary>
+<summary><b>📜 More Certifications (2)</b></summary>
 
+* [Sun'iy intellekt – NLP (nutq bilan ishlash)](https://mohirdev.uz/certificate/prac-e2261a41) — Mohirdev (Oct 2023)
 * [IELTS - 7.0](https://www.rahmatilla.uz/api/media/view?pathname=UZ00424504916-22-12-2024-ETRF-1791637462800-cjj9pke-LVrAkIvrXTbF5qUd7Jq1R4MhPqhZax.pdf) — IELTS IDP in Uzbekistan (Dec 2024)
 
 </details>
